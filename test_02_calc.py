@@ -54,3 +54,4 @@ def test_slow_calculator():
     finally:
         driver.quit()
 
+ #коммит для Pull Reguest
