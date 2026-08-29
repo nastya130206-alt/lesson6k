@@ -82,3 +82,4 @@ def test_checkout_flow_fixed():
     finally:
         driver.quit()
 
+ #коммит для Pull Reguest
